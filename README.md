@@ -6,13 +6,30 @@
 
 MA BioStat AI is a free web application for postgraduate students, lecturers, clinicians and health researchers. It helps users turn a research question into a study plan, calculate a sample size, analyse data and write up findings. The browser edition runs without a sign-in.
 
+## [Project assistant](https://awang-nawi.github.io/ma-biostat-ai-web/study-design.html?project=1)
+
+Choose **Fill dental example**, **Add objectives** and **Project assistant**. Select **Find gaps**, **Compare plans**, **Check recruitment** or **Practise viva** and press **Ask**. Guided review applies rules to the current project. Free-form responses can use a built-in browser language model or the optional local Qwen 0.5B model. The first local download from Hugging Face and jsDelivr is approximately 550 MB. Generation uses device memory, can be slow and can produce incorrect advice. Check the plan facts and numerical output before using a draft. No paid AI key is required.
+
+## [Team workspace](https://ma-biostat-ai.fluffy-grape-9329.chatgpt.site/?project=1&team=1#design)
+
+Cloud projects use the hosted edition. Sign in with ChatGPT to create a private cloud copy or join a review. To move a local project between editions, download a project backup and import it in the destination.
+
+1. Save a de-identified project in the hosted workspace. The saved copy includes objectives, interview history, draft answers and review notes. It excludes uploaded data, raw results and AI conversations.
+2. In **Manage access**, choose **Reviewer** for comments or **Editor** for comments and revisions. Send the one-use code privately. Codes expire in 24 hours. A new code supersedes any pending invitation.
+3. The recipient chooses **Join with a one-time code** and then **Open**. Discussion refreshes every 12 seconds while the project is open and visible. Owners can resolve comments or remove members.
+4. Choose **Save revision** to publish changes. Select **Follow saved revisions** to receive new versions when your local draft is unchanged. If two people edit the same version, export the unsaved draft and reconcile it against the latest version. The app does not merge concurrent edits. Revoking access cannot recall downloaded copies.
+
+## [Statistical validation](https://awang-nawi.github.io/ma-biostat-ai-web/methods-guide.html?checks=1)
+
+The numerical report contains 603 comparisons. It covers 42 data analyses, 71 sample size methods, 66 power methods, 11 effect size tools, held-out scores for six predictive models, tail probabilities and 13 additional scenarios. Choose a method to inspect results and tolerances or [download the CSV](https://awang-nawi.github.io/ma-biostat-ai-web/validation.csv). Sample counts must agree exactly. Checks use synthetic inputs with independent Python calculations. The scoring checks use the same held-out predictions. These results do not certify the algorithms on other inputs, model training, clinical performance or AI wording.
+
 ## [Project workspace](https://awang-nawi.github.io/ma-biostat-ai-web/study-design.html?project=1)
 
 1. Choose **Fill dental example**, then **Add objectives**. Three practice questions appear. For your own study, enter up to 25 objectives, one per line.
 2. Choose **Start interview** for one objective. Confirm the aim, group count, measurement schedule and outcome. If you do not have the inputs yet, defer the calculation or keep the example labelled as illustrative.
 3. Return to **Project workspace** to set the primary objective, compare recruitment targets and export a combined Word document or a CSV table. Check whether the same participants can contribute to each objective before choosing a recruitment target.
 4. Open **Review & viva** to check a de-identified Word or text excerpt, practise questions and record notes. The keyword checklist can miss context. Optional language suggestions require a compatible on-device model. You can download a review prompt without a model.
-5. **Save on this device** keeps a copy in this browser profile. Anyone with access to that profile can read it. For a different device or a supervisor, choose **Download project backup** and then **Import backup**. The JSON file includes objectives, interview responses and notes, so inspect it before sharing. Changes do not synchronise across devices.
+5. **Save on this device** keeps a copy in this browser profile. Anyone with access to that profile can read it. For a different device or a supervisor, choose **Download project backup** and then **Import backup**. The JSON file includes objectives, interview responses and notes, so inspect it before sharing. Local backups are separate from the hosted team workspace.
 
 In **Data analysis**, inspect missing cells, repeated rows and unusual values before testing. Recode only documented missing codes in a working copy. In **Results interpreter**, choose **Enter output values** and **Import an output table**. Paste a table with a header or choose a CSV or XLSX file. Verify the selected row, columns, method, scale and confidence level against the original output. Use **Word report & tables** for an editable draft.
 
